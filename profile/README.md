@@ -11,7 +11,6 @@ To learn more about our staff, boards, and other people involved in our work, vi
 | [phillycommunitywireless](https://github.com/phillycommunitywireless/phillycommunitywireless) | Our website — [phillycommunitywireless.org](https://phillycommunitywireless.org). Hugo, deployed to GitHub Pages. |
 | [docs](https://github.com/phillycommunitywireless/docs) | Technical documentation and onboarding — [docs.phillycommunitywireless.org](https://docs.phillycommunitywireless.org). mkdocs, deployed to Read the Docs. |
 | [pcwnetworkmap](https://github.com/phillycommunitywireless/pcwnetworkmap) · [pcwnetworkmap-api](https://github.com/phillycommunitywireless/pcwnetworkmap-api) | Public map of our network coverage, and the API that feeds it. |
-| [pcw-ansible](https://github.com/phillycommunitywireless/pcw-ansible) · [cloud-init](https://github.com/phillycommunitywireless/cloud-init) · [vmbackup-utils](https://github.com/phillycommunitywireless/vmbackup-utils) | Infrastructure — playbooks, server templates, backup utilities. |
 | [unifi-api-py](https://github.com/phillycommunitywireless/unifi-api-py) · [docker-UnifiBrowser](https://github.com/phillycommunitywireless/docker-UnifiBrowser) | Tooling for the Ubiquiti gear our network runs on. |
 | [pcw-scrollytelling-map](https://github.com/phillycommunitywireless/pcw-scrollytelling-map) | Experiment — scrollytelling map with MapLibre and OpenStreetMap. |
 
